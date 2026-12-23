@@ -23,6 +23,8 @@ const repoUrl = (slug: string, t = "") => withBase(`/r/${slug}/${t ? t + "/" : "
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
+    <link rel="apple-touch-icon" href={withBase("/apple-touch-icon.png")} />
     <script is:inline>
       (function () {
         try {
